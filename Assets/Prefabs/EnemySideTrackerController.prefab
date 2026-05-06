@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3442646762028779700
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2093440103681214658}
+  - component: {fileID: -2297192464587048283}
+  - component: {fileID: 1594743663183758738}
+  - component: {fileID: 8658127511439965668}
+  m_Layer: 0
+  m_Name: EnemySideTrackerController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2093440103681214658
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3442646762028779700}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-2297192464587048283
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3442646762028779700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d25a1d8cbe415f45abbf0f501924f98, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySideTrackerController
+  mainCamera: {fileID: 0}
+  playerTarget: {fileID: 0}
+  enemyPrefab: {fileID: 4977543351004493683, guid: 9cab2db11e6693c478b091ad0c4cf327, type: 3}
+  spawnZ: 100
+  activeZ: 60
+  spawnOffset: 25
+  visibleMarginX: 0.1
+  visibleMarginY: 0.12
+  centerGap: 0.04
+  entryDuration: 1.8
+  retargetInterval: 4
+  retargetMoveDuration: 1.1
+  followRangeX: 0.2
+  followRangeY: 0.16
+  projectilePrefab: {fileID: 4512898629663588649, guid: eec4b370e561ee74f9bc7aeba6f05640, type: 3}
+  firstShotDelayAfterEntry: 0.75
+  shotCooldown: 2.4
+  telegraphDuration: 0.4
+  projectileSpeed: 300
+  projectileLifetime: 3
+  projectileAttackName: Parry Shot
+  projectileDamage: 30
+  projectileIsParryable: 1
+  projectileIgnoreDashInvulnerability: 0
+--- !u!114 &1594743663183758738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3442646762028779700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 856b390789d928042940cd5981670b6c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyParryShooter
+  firePoint: {fileID: 0}
+  flashColor: {r: 1, g: 0, b: 0, a: 1}
+  flashPulseCount: 1
+--- !u!114 &8658127511439965668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3442646762028779700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0751d996ae601d94f962ab325993631d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyImmobilizer

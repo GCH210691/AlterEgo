@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cea3800d2e5ac9b4290f17945a5ecb1b, type: 3}
+  m_Name: Stage2
+  m_EditorClassIdentifier: Assembly-CSharp::StageDefinition
+  stageId: 2
+  stageName: Stage 2
+  shortDescription: Heavier forces. Stay sharp.
+  previewImage: {fileID: 0}
+  unlockedByDefault: 0
+  waveControllerPrefabs:
+  - {fileID: 3442646762028779700, guid: 87538f5a71e7c6746a13567b54973f8c, type: 3}
+  - {fileID: 2905530745199731374, guid: 504df7050c89aa841b66d03cef39064a, type: 3}
+  - {fileID: 4332028244406549574, guid: 95e58692703f6b548a7ee79a250a8457, type: 3}
+  - {fileID: 3442646762028779700, guid: 9ab532bc710e44145afdf7c5de540b6d, type: 3}
+  bossPrefab: {fileID: 4330842332246980395, guid: a1c260d5f4674304b85ba0cda5cab218, type: 3}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec4bda278d970474ca6a08149fbec5d4, type: 3}
+  m_Name: U1_PercentMoveSpeed
+  m_EditorClassIdentifier: Assembly-CSharp::PercentStatRollEffect
+  displayName: 
+  description: 
+  icon: {fileID: 0}
+  effectId: U1_PercentMoveSpeed
+  rarity: 2
+  target: 3
+  minPct: 2
+  maxPct: 10
+  poolMax: 100

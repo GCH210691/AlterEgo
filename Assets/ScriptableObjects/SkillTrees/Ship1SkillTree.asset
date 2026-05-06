@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59701feb656552046bde824c86a2f7e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SkillTreeDefinition
+  shipId: 1
+  nodes:
+  - nodeId: big_right
+    displayName: Killing Spree
+    description: 'On enemy or boss-part kill: +20% fire rate for 5s. Re-killing refreshes
+      the buff.'
+    cost: 300
+    prereqNodeIds: []
+    layoutPosition: {x: -480, y: 0}
+    isBigNode: 1
+    kind: 100
+    magnitude: 0
+    requiredShipLevel: 1
+  - nodeId: small_right_top
+    displayName: +10% ATK
+    description: Increases all weapon damage by 10%.
+    cost: 100
+    prereqNodeIds:
+    - big_right
+    layoutPosition: {x: -240, y: 120}
+    isBigNode: 0
+    kind: 1
+    magnitude: 0.1
+    requiredShipLevel: 5
+  - nodeId: small_right_mid
+    displayName: +10% HP
+    description: Increases max HP by 10% and heals by the same amount.
+    cost: 100
+    prereqNodeIds:
+    - big_right
+    layoutPosition: {x: -240, y: 0}
+    isBigNode: 0
+    kind: 2
+    magnitude: 0.1
+    requiredShipLevel: 5
+  - nodeId: small_right_bot
+    displayName: +5% Fire Rate
+    description: Fire 5% faster.
+    cost: 100
+    prereqNodeIds:
+    - big_right
+    layoutPosition: {x: -240, y: -120}
+    isBigNode: 0
+    kind: 4
+    magnitude: 0.05
+    requiredShipLevel: 8
+  - nodeId: big_mid
+    displayName: Phantom Dodge
+    description: 'When dodging: become near-invisible for 5s (10s cooldown). Enemies
+      attack the last seen position.'
+    cost: 500
+    prereqNodeIds:
+    - small_right_top
+    - small_right_mid
+    - small_right_bot
+    layoutPosition: {x: 0, y: 0}
+    isBigNode: 1
+    kind: 101
+    magnitude: 0
+    requiredShipLevel: 12
+  - nodeId: small_left_top
+    displayName: +10% ATK
+    description: Increases all weapon damage by 10%.
+    cost: 100
+    prereqNodeIds:
+    - big_mid
+    layoutPosition: {x: 240, y: 120}
+    isBigNode: 0
+    kind: 1
+    magnitude: 0.1
+    requiredShipLevel: 20
+  - nodeId: small_left_mid
+    displayName: +10% HP
+    description: Increases max HP by 10% and heals by the same amount.
+    cost: 100
+    prereqNodeIds:
+    - big_mid
+    layoutPosition: {x: 240, y: 0}
+    isBigNode: 0
+    kind: 2
+    magnitude: 0.1
+    requiredShipLevel: 28
+  - nodeId: small_left_bot
+    displayName: +5% Move Speed
+    description: Move 5% faster.
+    cost: 100
+    prereqNodeIds:
+    - big_mid
+    layoutPosition: {x: 240, y: -120}
+    isBigNode: 0
+    kind: 3
+    magnitude: 0.05
+    requiredShipLevel: 35
+  - nodeId: big_left
+    displayName: Magazine Surge
+    description: Killing an enemy with the laser fully refills the magazine.
+    cost: 800
+    prereqNodeIds:
+    - small_left_top
+    - small_left_mid
+    - small_left_bot
+    layoutPosition: {x: 480, y: 0}
+    isBigNode: 1
+    kind: 102
+    magnitude: 0
+    requiredShipLevel: 42
